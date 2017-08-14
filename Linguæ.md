@@ -7,7 +7,9 @@ This proposal provides :
 - tools to manage the localization of FileMaker apps.
 
 This goal is to adopt a common standard and popularize it in our developments.
+
 ---
+
 ### Français
 
 La proposition présentée ici concerne une nouvelle approche pour la localisation des apps FileMaker rendue possible par FileMaker Pro 16.
